@@ -1,11 +1,86 @@
-# Online banking System
+# 🏦 Digital Banking System
 
-- The goal of this project is to create an online bank management system for bank customers and administrators to manage customer’s bank accounts. This application can simulate real-world banking activities. It enables bank customers to conduct virtual bank transactions, view bank transactions, manage their accounts, send messages to administrators, and track their expenses.
+<div align="center">
 
-- The server side is built using SpringBoot technology and JAVA as the primary programming language. All bank data will be stored in the MySQL database and retrieved as needed for display, and client side technologies such as ReactJs, TailwindCSS/BootStrap, HTML, and other technologies such as Docker and required APIs will be used as needed.
+### A Full-Stack Online Banking Application
 
-- This application will be a web application for the best convenience of the customer. The webpages will be screen-size responsive. To ensure that the application is user-friendly for all customers, it will be tested with various web browsers, mobile devices, and PCs.
+A web-based banking platform designed to simulate real-world banking activities for customers and administrators.
 
-## ER Diagram
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-![erdiagram](./erdiagram/ER.png)
+</div>
+
+---
+
+## ✨ Overview
+
+Digital Banking System is a full-stack web application that simulates essential banking operations through a customer-friendly interface.
+
+The platform allows customers to manage their bank accounts, perform virtual transactions, view transaction history, track expenses and communicate with administrators.
+
+It also provides administrative capabilities for managing customer banking accounts.
+
+## 🚀 Features
+
+### 👤 Customer Features
+- Manage bank accounts.
+- Perform virtual banking transactions.
+- View transaction history.
+- Track personal expenses.
+- Send messages to administrators.
+
+### 🛡️ Administration
+- Manage customer banking accounts.
+- Support banking operations through an administrative interface.
+
+## 🏗️ Architecture
+
+The application follows a client-server architecture.
+
+| Component | Responsibility |
+|---|---|
+| Client | User interface and customer interactions |
+| Server | Backend services and banking operations |
+| Database | Persistent storage of banking information |
+| ER Diagram | Database relationship design |
+
+## 🛠️ Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Backend | Java, Spring Boot |
+| Frontend | React.js, HTML, Tailwind CSS / Bootstrap |
+| Database | MySQL |
+| Containerisation | Docker (as described in the original project) |
+
+## 📁 Project Structure
+
+```text
+Digital_Banking_System/
+│
+├── client/
+│   └── Frontend application
+│
+├── server/
+│   └── Backend application
+│
+├── erdiagram/
+│   └── Database design
+│
+└── README.md
+```
+
+## 🎯 Project Objective
+
+The objective of this project is to explore full-stack application development by bringing together frontend development, backend services, database management and the core workflows of an online banking platform.
+
+---
+
+<div align="center">
+
+**Built with curiosity and a passion for software development. 💙**
+
+</div>
